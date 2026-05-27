@@ -1,0 +1,15 @@
+{
+  "name": "teacher-notebook",
+  "version": "0.4.9",
+  "private": true,
+  "description": "교무수첩 — 오늘의 교실 데스크탑 사이드 도크",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "dist": "node scripts/build-dist.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}
